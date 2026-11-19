@@ -1,11 +1,11 @@
 ---
 name: survivorpulse-grooming-workflow
-description: "Story grooming workflow rules for SurvivorPulse — Kanban status stages, agent responsibilities, comment requirements, review/approval gates"
+description: "Story grooming workflow rules for SurvivorPulse — Kanban status stages, agent responsibilities, comment requirements, review/approval gates, human-readable plain-English layer on tickets AND other artifacts"
 metadata: 
   node_type: memory
   type: project
   originSessionId: 05ccac44-e27d-4fd9-9c82-33667d4544ae
-  modified: 2026-09-22T15:04:38.605Z
+  modified: 2026-11-19T00:00:00.000Z
 ---
 
 Story grooming workflow for the SurvivorPulse Notion backlog (SP Stories & Tasks database).
@@ -83,6 +83,16 @@ Agent-level Description/AC/Test Cases/Comments stayed exactly as-is (agents need
 - 🗣️ is the fixed marker — a human scanning a ticket reads only the 🗣️ lines
 - **Author:** Ann (Description/AC) and Vlad (Test Cases) write both layers; whoever posts a comment writes its 🗣️ line
 - **Backfill scope (founder ruling 2026-09-22):** tickets in Ready/In Progress/In Review get Description/AC/Test Cases retrofitted; Backlog/Grooming tickets pick it up naturally through normal grooming; Done/Cancelled are not backfilled
+
+## Human-Readable Artifacts Beyond Tickets (added 2026-11-19, Operating Model §4.10)
+
+Same 🗣️ convention, extended from tickets to written artifacts: `docs/decision-log/*.md` entries, founder sign-off review packs, and other founder-facing `docs/` files in the SurvivorPulse repo. Detailed/technical content is never edited to make room for it — strictly additive, same as ticket grooming.
+
+- **Placement:** short artifact (typical decision log, short review pack) — one 🗣️ summary line at the very top, under the title. Long artifact (multi-section decision log, multi-page review pack) — one 🗣️ line per major heading/section, mirroring the per-AC/TC-item treatment, not one whole-doc summary.
+- **Author:** whoever writes the artifact writes its own 🗣️ line(s).
+- **Backfill scope (founder ruling 2026-11-19):** going forward on everything in scope; retroactively, only on artifacts tied to currently active (non-Done/non-Cancelled) work — not a blanket `docs/` sweep. First pass (2026-11-19): the 8 `docs/decision-log/` entries from 2026-11-04 onward (rival import EPI-1–4, Copy User Data SST-2047/2052, Game Plan entry/end-week selection — all tied to In Progress/In Review tickets).
+- **Review packs:** a scratchpad-only pack is often ephemeral (cleared on reboot/cleanup) — the rule governs packs shared durably (a published Artifact, a committed repo file, a Notion-linked doc); a scratchpad pack that's already gone isn't backfilled.
+- **Known gap closed:** the 2026-09-22 backfill explicitly skipped bug tickets whose real content lives in the page BODY (`## Description` / `## Steps to reproduce` headings) rather than the Description/AC/Test Cases properties. Those get one 🗣️ line at the top of the page body instead — same top-of-doc rule as any other artifact. 2026-11-19: closed for the 16 open (non-Done/non-Cancelled) bug tickets with body-only content.
 
 ## Assigned To Agent Field
 
